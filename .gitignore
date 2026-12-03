@@ -1,1 +1,4 @@
 .taste-skill/
+dist/
+dist-upload.zip
+.wrangler/
